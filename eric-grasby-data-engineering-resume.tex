@@ -108,7 +108,8 @@
 \newenvironment{twocolentry}[2][]{
     \onecolentry
     \def\secondColumn{#2}
-    \setcolumnwidth{\fill, 4.5 cm}
+    %\setcolumnwidth{\fill, 4.5 cm}
+    \setcolumnwidth{\fill, 6.25 cm}
     \begin{paracol}{2}
 }{
     \switchcolumn \raggedleft \secondColumn
@@ -169,29 +170,27 @@
         \kern 5.0 pt%
         \AND%
         \kern 5.0 pt%
-        \mbox{\hrefWithoutArrow{ecgrasby@icloud.com}{ecgrasby@icloud.com}}%
+        \mbox{\hrefWithoutArrow{mailto:ecgrasby@icloud.com}{ecgrasby@icloud.com}}%
+        \kern 5.0 pt%
+        \AND%
+        %\kern 5.0 pt%
+        %\mbox{\hrefWithoutArrow{tel:+501-837-9144}{501-837-9144}}%
+        %\kern 5.0 pt%
+        %\AND%
+        \kern 5.0 pt%
+        \mbox{\hrefWithoutArrow{https://linkedin.com/in/echarlesgrasby}{linkedin.com/in/echarlesgrasby}}%
         \kern 5.0 pt%
         \AND%
         \kern 5.0 pt%
-        \mbox{\hrefWithoutArrow{tel:+501-837-9144}{501.837.9144}}%
-        \kern 5.0 pt%
-
-
-        \mbox{\hrefWithoutArrow{https://linkedin.com/in/echarlesgrasby}{LinkedIn: https://linkedin.com/in/echarlesgrasby}}%
-        \kern 5.0 pt%
-        \AND%
-        \kern 5.0 pt%
-        \mbox{\hrefWithoutArrow{https://github.com/echarlesgrasby}{GitHub: https://github.com/echarlesgrasby}}%
+        \mbox{\hrefWithoutArrow{https://ericgrasby.xyz/}{https://ericgrasby.xyz/}}%
     \end{header}
 
     \vspace{5 pt - 0.3 cm}
-
-
-    \section{Summary}
-        
+    \section{Profile}
         \begin{onecolentry}
-            I am a team-oriented developer and analyst with over 10 years of experience across several industries and problem domains. My programming expertise has come from working in Agile development teams, and ranges across multiple layers of the modern application stack, including back-end development, user interface development, cloud infrastructure, and custom data processing code. I am open to both remote work and relocation opportunities.
-            %\textit{I am currently based in Little Rock, AR, but I am very open both to remote work opportunities and relocation.}
+            Software engineer and data systems specialist with 10+ years of experience building production applications and platforms in the energy sector and beyond. 
+            My expertise spans full-stack application development, cloud infrastructure, and large-scale data processing, including a research focus on monitoring and surveillance systems for wholesale electricity markets. 
+            I am a curious developer and am currently pursuing a Ph.D. while contributing to market monitoring applications at SPP.
         \end{onecolentry}
 
         \vspace{0.2 cm}
@@ -213,76 +212,25 @@
 %
    %     \end{highlightsforbulletentries}
    % \end{onecolentry}
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%   Multi-Layer Layout: Uncomment this if you want a multi-layer bullet point section for "Technical Skills"
-%
-%        \section{Technical Skills}
-%
-%        \begin{threecolentry}{
-%            \begin{itemize}
-%                \item Java, Scala, Python, C\#, Golang
-%                \item SQL (T-SQL, PL/SQL)
-%                \item Linux Shell (bash/sh/ksh), PowerShell
-%                \item Terraform (HCL)
-%                \item ETL Development (SSIS, Informatica, Apache Spark)
-%            \end{itemize}
-%        }{ %% Frameworks
-%            \begin{itemize}
-%                \item Spring Framework (Spring Boot), Vert.X
-%                \item React.js, Vue.js
-%                \item Kubernetes (AKS, Rancher)
-%                \item Git, Bitbucket
-%                \item Containerization (Docker)
-%            \end{itemize}
-%        } 
-%
-%        %% General Technologies
-%        \begin{itemize}
-%            \item Microsoft SQL Server
-%            \item Netezza
-%            \item AWS Redshift
-%            \item AWS RDS MySQL
-%            \item Google Cloud Platform (GCP) Services
-%            \item CI/CD (Jenkins, AWS CodeBuild)
-%        \end{itemize}
-%        \end{threecolentry}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-    \section{Technical Skills}
-        \begin{onecolentry}
-            \begin{itemize}
-                \item \textbf{Programming Languages}: Java, Python, C\#, Scala, Golang, SAS
-                \item \textbf{Frameworks}: React.js, Vue.js, Spring Boot
-                \item \textbf{Other Languages}: Linux Shell (bash, sh, ksh), Microsoft PowerShell, Terraform (HCL), SQL (T-SQL, PL/SQL)
-                \item \textbf{Platforms}: Kubernetes (AKS, Rancher), Amazon Web Services (AWS), Google Cloud Platform (GCP), Docker
-                \item \textbf{Databases}: Microsoft SQL Server, Netezza, AWS RedShift, AWS RDS MySQL
-                \item \textbf{Code Management}: Git (BitBucket), SVN, CI/CD (Jenkins, AWS CodeBuild)
-                \item \textbf{ETL Development}: Apache Spark, Informatica, SSIS
-            \end{itemize}
-        \end{onecolentry}
-    
+        
     \section{Experience}
-    
-        \begin{twocolentry}{
-            May 2020 – May 2021, January 2022 - Present
-        }
-            \textbf{Senior Software Engineer}, Southwest Power Pool (SPP) -- Little Rock, AR \end{twocolentry}
 
+        \begin{twocolentry}{
+            August 2024 -- Present
+        }
+            \textbf{Senior Market Analyst}, SPP Market Monitoring Unit -- Little Rock, AR \end{twocolentry}
         \vspace{0.10 cm}
+        
         \begin{onecolentry}
             \begin{highlights}
-                \item Worked as a rotational developer across several cross-functional teams within SPP's IT organization, including: engineering application development, site reliability support, and our organization's energy market monitoring (MMU) unit.
-                \item Led the development of the Engineering Platform project at SPP, a Kubernetes-based web application that spawns user-defined processes to run on the Argo Workflows platform (hosted at SPP). This granted our engineering division (90+ electrical engineers) the ability to develop custom workflows to process electrical engineering studies.
-                \item Led the effort to develop a comprehensive user manual to document the features and functionality of the application.
-                \item Designed, developed, deployed, and supported web applications in React.js and Java/Spring Boot to process engineering study data for SPP's engineering planning organization.
-                \item Developed and supported ETL processing (Informatica \& SAS) for loading real-time energy data to various operational databases.
                 \item Developed and supported SAS programs used in energy market surveillance and analytics across a large base of energy market participants.
-                \item Supported a highly-available and distributed process historian system across a fleet of enterprise servers.
-                \item Participated in 24x7 on-call duties, as assigned.
+                \item Led the outreach, research, analysis, and write-up for on two (2) separate referrals on market participant behavior and submitted them to the Division of Investigation at FERC.
+                \item Contributing report writer for the SPP Annual State of the Market Reports [  \href{https://spp.org/documents/76798/2025_annual_state_of_the_market_report.pdf}{2025}, \href{https://spp.org/documents/73953/2024_annual_state_of_the_market_report.pdf}{2024}, \href{https://spp.org/documents/69330/2022%20annual%20state%20of%20the%20market%20report.pdf}{2022} ]
+                \item Worked with management to research and onboard a new analytics platform (SAS Viya) to modernize our department's surveillance monitoring.
+                \item Participated in a 24x7 on-call rotation.
             \end{highlights}
         \end{onecolentry}
-
+        
         \vspace{0.75 cm}
 
         \begin{twocolentry}{
@@ -290,22 +238,40 @@
         }
         \textbf{DevOps Engineer}, First Orion Corporation -- North Little Rock, AR \end{twocolentry}
 
-        \vspace{0.10 cm}
-        
         \begin{onecolentry}
             \begin{highlights}
             \item Worked with a team of DevOps Engineers to manage an infrastructural codebase for the AWS platform using Hashicorp Terraform (HCL).
             \item Developed and deployed data processing flows using Scala and Apache Spark that supported a high-volume scam call detection framework.
-            \item Refactored existing Kubernetes Helm charts into Terraform to streamline deployments for an API gateway.
+            \item Developed Terraform code to streamline deployments for the company's main API gateway (\textit{First Orion Runtime Platform}) that allowed authentication and logging for the entire customer base.
             \item Participated in providing support for a Tier-2 on-call rotation for Data Operations.
             \item Documented troubleshooting procedures and the onboarding process (for new developers).
-            \item Pulled the team together, on several occasions, onto troubleshooting bridge calls to resolve platform issues (outages, job failures, etc.)
-            \item Developed operational run-books for First Orion’s data products at the request of an enterprise client.
-            \item Assisted with efforts to enable First Orion to acquire their corporate ISO certification in Q4 2021
+            \item Gathered and provided evidence for a high priority RFP project for a major potential telecommunications client.
+            \item Helped develop operational run-books for First Orion’s data products.
+            \item Contributor on the project that led First Orion to acquire their corporate ISO certification in Q4 2021.
             \end{highlights}
         \end{onecolentry}
 
         \vspace{0.75 cm}
+        
+        \begin{twocolentry}{
+          May 2020 -- 2021; Jan 2022 -- Aug 2024
+        }
+            \textbf{Programmer/Developer II}, SPP -- Little Rock, AR \end{twocolentry}
+        \vspace{0.10 cm}
+        \begin{onecolentry}
+            \begin{highlights}
+                \item Worked as a rotational developer across several cross-functional teams within SPP's IT organization, including: engineering application development and site reliability support.
+                \item Served as the primary developer for the Engineering Platform project at SPP, a Kubernetes-based web application that spawns user-defined processes to run on the Argo Workflows platform (hosted at SPP). This granted our engineering division (90+ electrical engineers) the ability to develop custom workflows to process electrical engineering studies.
+                \item Led documentation and enablement for the Engineering Platform project by creating a role-specific user and developer guide for technical and nontechnical users alike.
+                \item Designed, developed, deployed, and supported web applications in React.js and Java/Spring Boot to process engineering study data for SPP's engineering planning organization.
+                \item Developed and supported ETL processing for loading real-time energy data to operational databases and member-facing web applications.
+                \item Supported a highly-available and distributed process historian system across a fleet of enterprise servers.
+                \item Participated in a 24x7 on-call rotation.
+            \end{highlights}
+        \end{onecolentry}
+
+        \vspace{0.75 cm}
+
         \begin{twocolentry}{
             June 2017 - May 2020
         }
@@ -318,6 +284,7 @@
                 \item Co-developed a data warehousing process in SQL Server to consolidate and match 0.5 billion back-logged mailing records against a Merkle product database.
                 \item Developed and maintained custom ETL solutions to facilitate the processing of client mailing campaigns that constituted millions of production records per week.
                 \item Performed client-facing responsibilities (requirements modeling) to support customer feature requests.
+                \item Supported a highly available web service that provided near real-time access to customer data for mortgage loan origination.
                 \item Participated in 24x7 on-call duties, as assigned.
             \end{highlights}
         \end{onecolentry}
@@ -325,9 +292,10 @@
         \vspace{0.75 cm}
 
         \begin{twocolentry}{
-            September 2015 - May 2017
+            Sept. 2015 - May 2017
         }
-            \textbf{Due Diligence Intern}, Fund For Arkansas' Future, LLC -- Little Rock, AR\end{twocolentry}
+            \textbf{Intern -- Due Diligence}, Fund For Arkansas' Future -- Little Rock, AR 
+        \end{twocolentry}
 
         \vspace{0.10 cm}
         \begin{onecolentry}
@@ -337,70 +305,87 @@
             \end{highlights}
         \end{onecolentry}
 
+        \section{Technologies}
+
+        \begin{threecolentry}{
+            \begin{itemize}
+                \item Java, Python, SAS, C\#, Golang, Scala
+                \item SQL (T-SQL, PL/SQL)
+                \item Linux Shell (bash/sh/ksh), PowerShell
+                \item Hashicorp Terraform
+            \end{itemize}
+        }{ %% Frameworks
+            \begin{itemize}
+                \item Spring Framework (Spring Boot), Vert.X
+                \item React.js, Vue.js
+                \item Kubernetes (AKS)
+                \item Git, Bitbucket
+                \item Playwright
+            \end{itemize}
+        } 
+        %% General Technologies
+        \begin{itemize}
+            \item Microsoft SQL Server
+            \item Netezza
+            \item AWS Redshift
+            \item AWS RDS MySQL
+            \item Apache Spark
+        \end{itemize}
+        \end{threecolentry}
+        
     \vspace{0.2 cm}
     
         \section{Education}
         \begin{samepage}
-        \begin{twocolentry}{
-            \href{https://ualr.edu/informationscience} ualr.edu/informationscience 
-        }
+        \begin{onecolentry}{
             \textbf{University of Arkansas at Little Rock (UALR)}
-        \end{twocolentry}
+        }
+            \hfill{} School of Computer and Information Science
+        \end{onecolentry}
              
         
         \vspace{0.25cm}
 
         \begin{twocolentry}{
-            August 2024 - Present
+            Aug 2024 - Present
         }
             Doctor of Philosophy (Ph.D.), Computer and Information Sciences
         \end{twocolentry}
         
         \begin{twocolentry}{
-            August 2018 - May 2020
+            Aug 2017 - May 2020
         }
-            Masters of Science, Information Quality
+            Master of Science, Information Quality
         \end{twocolentry}
 
         \begin{twocolentry}{
-            August 2014 - May 2018
+            Aug 2014 - May 2018
         }
             Bachelor of Science, Information Science
         \end{twocolentry}
         
         \vspace{0.5 cm}
         
+        \textbf{Dissertation} \\
             \begin{onecolentry}
-                \textbf{A Domain-Specific Language Approach To Support Monitoring and Surveillance Within Wholesale Electricity Markets}
+            \vspace{0.10 cm}
+                A Domain-Specific Language Approach to Monitoring and Surveillance in Wholesale Electricity Markets \\ 
+                \vspace{0.10 cm}
+                \underline{GitHub:} \href{https://github.com/echarlesgrasby/dissertation}{github.com/echarlesgrasby/dissertation}
             \end{onecolentry}
 %
-            \vspace{0.10 cm}
+            \vspace{0.30 cm}
             
         \begin{onecolentry}
-            %\mbox{Eric C. Grasby}%, \mbox{\textbf{\textit{John Doe}}}, \mbox{Samwise Gamgee}
+            \vspace{0.15 cm}
+            \textbf{Academic Volunteer Service} 
 
-                \vspace{0.10 cm}
-                
-    %    \href{https://doi.org/10.1109/TASC.2023.3340648}{10.1109/TASC.2023.3340648}
-         This is my dissertation that is currently still under development. It is expected to be finalized in 2026.
-         \newline
-         \url{https://github.com/echarlesgrasby/dissertation}
-
-         \vspace{0.2 cm}
-         
+            \begin{itemize}
+             \item Invited reviewer, IEEE International Conference on Big Data (2025); Applied AI for Public Safety and Security Workshop on Big Data (AI-PublicSecurity-2025).  
+             \item Volunteer Data Quality Contributor,  \href{https://saslexicon.org/authors/_G/EricCGrasby.html}{SAS LEX.ICON.} October 2026 - Present; Curating the site's archive of historical SAS conference papers.
+            \end{itemize}
         \end{onecolentry}
-
-        \section{Academic Service}
-        \begin{twocolentry}{
-            July 2025 - November 2025
-        }
-            \textbf{Workshop Program Committee Member} --- Invited by Dr. Wei Dai (Purdue) \\ Applied Artificial Intelligence for Public Safety and Security Workshop on Big Data, 2025 \textit{(AI-PublicSecurity-2025)}
-            \vspace{0.2 cm}
-        \end{twocolentry}
-
-        \begin{onecolentry}
-            I served as a member on the paper review committee for this workshop. AI-PublicSecurity-2025 was held in conjunction with the 2025 IEEE International Conference on Big Data, Macau
-        \end{onecolentry}
+        
     \end{samepage}
 
     \vspace{0.2 cm}
@@ -468,12 +453,12 @@
         %\end{onecolentry}
     
 
-    \section{Awards}
+%    \section{Accolades}
+%
+%        \begin{twocolentry}{
+%            2009
+%        }
+%            Eagle Scout, BSA Troop 770
+%        \end{twocolentry}
 
-        \begin{twocolentry}{
-            2009
-        }
-            Eagle Scout, BSA Troop 770
-        \end{twocolentry}
-    
 \end{document}
